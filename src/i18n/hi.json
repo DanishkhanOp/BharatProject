@@ -1,0 +1,12 @@
+{
+    "title": "हमारी आवाज़, हमारे अधिकार",
+    "selectDistrict": "अपना ज़िला चुनें",
+    "description": "अपने ज़िले की मनरेगा की स्थिति को सरल रूप में देखें।",
+    "viewDashboard": "डैशबोर्ड देखें",
+    "householdsWorked": "काम करने वाले परिवार",
+    "personDaysGenerated": "सृजित मानव-दिवस",
+    "fundsUtilized": "खर्च की गई राशि (₹)",
+    "districtPerformance": "{{district}} ज़िले का प्रदर्शन",
+    "loading": "डेटा लोड हो रहा है..."
+  }
+  

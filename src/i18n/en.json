@@ -1,0 +1,12 @@
+{
+    "title": "Our Voice, Our Rights",
+    "selectDistrict": "Select Your District",
+    "description": "View your district’s MGNREGA performance in an easy-to-understand format.",
+    "viewDashboard": "View Dashboard",
+    "householdsWorked": "Households Worked",
+    "personDaysGenerated": "Person-Days Generated",
+    "fundsUtilized": "Funds Utilized (₹)",
+    "districtPerformance": "{{district}} District Performance",
+    "loading": "Loading data..."
+  }
+  
